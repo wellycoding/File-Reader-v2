@@ -706,9 +706,13 @@ int main() {
 		std::string findCommand = std::string(DirName) + "\\*.*";
 		if (!directoryExists(DirName))
 		{
-			_mkdir(DirName);
-			std::string defaultFile = std::string(DirName) + "\\wellyData.txt";
-			std::ofstream(defaultFile).close();
+			if (_mkdir(DirName) != 0) {
+				std::string defaultFile = std::string(DirName) + "\\wellyData.txt";
+				std::ofstream(defaultFile).close();
+			}
+			else {
+				std::perror("Unable to create folder.");
+			}
 		}
 		HANDLE hFind = FindFirstFileA(findCommand.c_str(), &fileData);
 		if (exit) {

@@ -6,11 +6,11 @@
 #include <cmath> // Add this for floor and round
 
 nodelist::nodelist() {
-    // Initialize multiDataList if needed (no explicit initialization required for std::vector)
+
 }
 
 nodelist::~nodelist() {
-    // Destructor logic if needed
+    multiDataList.clear();
 }
 
 void nodelist::sporaticFillup()
@@ -36,8 +36,8 @@ void nodelist::multisporaticFillup(int repX, int repY)
 
     srand(static_cast<unsigned int>(time(0)));
     char delimiter = '_';
-    int sizeX = round(MAX_SIZE * repX);
-    int sizeY = round(MAX_SIZE * repY);
+    int sizeX = (int)(round(MAX_SIZE * repX));
+    int sizeY = (int)(round(MAX_SIZE * repY));
 
     multiDataList.clear();
 
