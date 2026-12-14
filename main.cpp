@@ -700,7 +700,6 @@ int main() {
 	int addIndex = -1;
 	std::string allLines = ""; // every line combined from the lines vector
 	int backupFileIndex;
-
 	while (true) {
 		numFiles = 0;
 		filelist.clear();
