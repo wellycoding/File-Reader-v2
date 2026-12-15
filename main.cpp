@@ -21,18 +21,18 @@
 //A = ANSI (uses char)
 //W = Wide(uses wchar_t, Unicode)
 
-void PlaySoundWAV(const wchar_t* file_path, bool loop) {
-	if (loop) PlaySound(file_path, NULL, SND_FILENAME | SND_ASYNC | SND_LOOP);
-	else if (!loop) PlaySound(file_path, NULL, SND_FILENAME | SND_ASYNC);
-	if (!PlaySound(file_path, NULL, SND_FILENAME | SND_ASYNC | SND_LOOP))
-	{
-		std::cout << "Failed to load and loop sound!" << std::endl;
-	}
-	if (!PlaySound(file_path, NULL, SND_FILENAME | SND_ASYNC))
-	{
-		std::cout << "Failed to load sound!" << std::endl;
-	}
-}
+//void PlaySoundWAV(const wchar_t* file_path, bool loop) {
+//	if (loop) PlaySound(file_path, NULL, SND_FILENAME | SND_ASYNC | SND_LOOP);
+//	else if (!loop) PlaySound(file_path, NULL, SND_FILENAME | SND_ASYNC);
+//	if (!PlaySound(file_path, NULL, SND_FILENAME | SND_ASYNC | SND_LOOP))
+//	{
+//		std::cout << "Failed to load and loop sound!" << std::endl;
+//	}
+//	if (!PlaySound(file_path, NULL, SND_FILENAME | SND_ASYNC))
+//	{
+//		std::cout << "Failed to load sound!" << std::endl;
+//	}
+//}
 
 void static skipLine(void) {
 	std::cout << std::endl;
